@@ -1,0 +1,112 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  safeArea: { flex: 1, backgroundColor: '#0e1116' },
+  container: {
+    flex: 1,
+    padding: 20,
+    gap: 16,
+    justifyContent: 'center',
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: '700',
+    color: '#e6edf3',
+    textAlign: 'center',
+    marginBottom: 8,
+  },
+  card: {
+    backgroundColor: '#161b22',
+    borderRadius: 16,
+    padding: 16,
+    gap: 10,
+    shadowColor: '#000',
+    shadowOpacity: 0.2,
+    shadowRadius: 12,
+    shadowOffset: { width: 0, height: 6 },
+    elevation: 6,
+  },
+  label: { color: '#c9d1d9', marginBottom: 4, fontWeight: '600' },
+  input: {
+    backgroundColor: '#0d1117',
+    color: '#e6edf3',
+    borderWidth: 1,
+    borderColor: '#30363d',
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontSize: 16,
+    marginBottom: 8,
+  },
+  inputError: { borderColor: '#f8514f' },
+  errorText: {
+    color: '#f8514f',
+    fontSize: 14,
+    marginBottom: 4,
+    fontWeight: '500',
+  },
+  row: {
+    flexDirection: 'row',
+    gap: 12,
+  },
+  buttonPrimary: {
+    flex: 1,
+    backgroundColor: '#238636',
+    paddingVertical: 12,
+    borderRadius: 12,
+    alignItems: 'center',
+  },
+  buttonDisabled: {
+    opacity: 0.5,
+  },
+  buttonPressed: {
+    transform: [{ scale: 0.97 }],
+  },
+  buttonPrimaryText: {
+    color: '#ffffff',
+    fontWeight: '600',
+    fontSize: 16,
+  },
+  buttonSecondary: {
+    flex: 1,
+    backgroundColor: '#30363d',
+    paddingVertical: 12,
+    borderRadius: 12,
+    alignItems: 'center',
+  },
+  buttonSecondaryPressed: {
+    backgroundColor: '#484f58',
+  },
+  buttonSecondaryText: {
+    color: '#e6edf3',
+    fontWeight: '600',
+    fontSize: 16,
+  },
+  resultBox: {
+    marginTop: 12,
+    backgroundColor: '#0d1117',
+    borderRadius: 12,
+    padding: 16,
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#30363d',
+  },
+  resultLabel: {
+    color: '#8b949e',
+    fontSize: 14,
+    marginBottom: 4,
+    fontWeight: '600',
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+  },
+  resultValue: {
+    color: '#e6edf3',
+    fontSize: 24,
+    fontWeight: '700',
+  },
+  hint: {
+    color: '#8b949e',
+    textAlign: 'center',
+    fontSize: 12,
+  },
+});
